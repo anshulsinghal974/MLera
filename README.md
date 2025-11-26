@@ -44,33 +44,6 @@ A modern, interactive web platform for learning Machine Learning concepts with c
 - Node.js 18+ 
 - npm or yarn
 
-### Installation
-
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd MLera
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Run the development server:
-```bash
-npm run dev
-```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
-
-### Build for Production
-
-```bash
-npm run build
-npm start
-```
-
 ## Project Structure
 
 ```
@@ -95,58 +68,6 @@ MLera/
 └── package.json
 ```
 
-## Deployment on Vercel
-
-### Automatic Deployment
-
-1. Push your code to GitHub/GitLab/Bitbucket
-2. Import your repository in [Vercel](https://vercel.com)
-3. Vercel will automatically detect Next.js and configure the build
-4. Deploy!
-
-### Manual Deployment
-
-1. Install Vercel CLI:
-```bash
-npm i -g vercel
-```
-
-2. Deploy:
-```bash
-vercel
-```
-
-3. Follow the prompts to complete deployment
-
-### Environment Variables
-
-No environment variables are required for basic functionality. If you plan to add authentication or API integrations, configure them in Vercel's project settings.
-
-## Color Scheme
-
-- **Light Mode**: Light blue (#e6f1ff) and white backgrounds
-- **Dark Mode**: Dark blue (#0a1628) with gray accents
-- **Primary Color**: Blue (#3b82f6 / #0079e6)
-- **Accent Colors**: Green (success), Yellow (warnings), Red (errors)
-
-## Navigation Structure
-
-- Home
-- Learning Path
-- Challenges
-- My Courses
-- Achievements
-- Buddy
-- Lexicon
-- Profile
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -164,4 +85,3 @@ This project is open source and available under the MIT License.
 - Mobile app version
 - Video course integration
 - Certificate generation
-
