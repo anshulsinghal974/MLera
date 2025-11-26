@@ -44,7 +44,7 @@ export default function LinearRegressionModule() {
               <h2 className="text-2xl font-bold">What is Linear Regression?</h2>
             </div>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              Linear Regression is one of the most fundamental and widely used techniques in the field of machine learning and statistics. At its core, it's a method for modeling the relationship between a{' '}
+              Linear Regression is one of the most fundamental and widely used techniques in the field of machine learning and statistics. At its core, it&rsquo;s a method for modeling the relationship between a{' '}
               <span className="text-blue-600 dark:text-blue-400 font-semibold">dependent variable</span> (often denoted as Y) and one or more{' '}
               <span className="text-blue-600 dark:text-blue-400 font-semibold">independent variables</span> (X) by fitting a linear equation to the observed data.
             </p>
